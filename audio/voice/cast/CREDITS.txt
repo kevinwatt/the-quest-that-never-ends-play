@@ -1,0 +1,6 @@
+配角英文語音由 Piper 合成，使用 en_GB-vctk-medium 的多個說話者音色。
+Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_GB/vctk/medium/MODEL_CARD
+Training corpus: CSTR VCTK Corpus 0.92, University of Edinburgh
+https://datashare.ed.ac.uk/handle/10283/3443
+Corpus license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
